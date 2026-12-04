@@ -68,13 +68,12 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 	4. extrude the sketch.
 
 ## INPUT
-![image](https://user-images.githubusercontent.com/113594316/198495472-9a69edb1-f0c6-470c-b9ae-fe282fa6a678.png)
+<img width="670" height="682" alt="Screenshot 2026-12-04 192031" src="https://github.com/user-attachments/assets/1dc0266d-b7e2-4d7f-8c06-c23642841152" />
+
 
 ## OUTPUT
 
-<img width="1916" height="1016" alt="Screenshot 2026-12-01 233449" src="https://github.com/user-attachments/assets/f86f52b0-df25-4646-81bb-f2a79921a51c" />
-
-<img width="1917" height="1015" alt="Screenshot 2026-12-01 233416" src="https://github.com/user-attachments/assets/7588a65f-7725-43e2-961d-4358cf47c7be" />
+<img width="852" height="613" alt="Screenshot 2026-12-04 194043" src="https://github.com/user-attachments/assets/2f652bd2-aaf3-4256-b9b8-d675022626f7" />
 
 
 
